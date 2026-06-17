@@ -6,8 +6,8 @@
 
 📍 Mexico City, Mexico
 
+[![Website](https://img.shields.io/badge/Website-jonathan.dev-0A66C2?style=flat&logo=google-chrome&logoColor=white)](https://dev-portfolio-3ddc3.web.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-luster02-181717?style=flat&logo=github)](https://github.com/luster02)
-
 </div>
 
 ---
